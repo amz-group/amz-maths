@@ -10,6 +10,8 @@ const PORT = Number(process.env.PORT) || 3000;
 
 const BLOCKED_PATHS = new Set([
   '/server.js',
+  '/build.mjs',
+  '/vercel.json',
   '/package.json',
   '/package-lock.json',
   '/metadata.json',
